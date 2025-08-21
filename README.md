@@ -1,1 +1,1 @@
-# A-trading-company-
+# A-trading-company
